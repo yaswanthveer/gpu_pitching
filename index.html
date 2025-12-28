@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="GPU Pitch Meeting - Comprehensive guide to GPU economics, semiconductor value chains, and AI infrastructure investment in India">
+    <meta name="keywords" content="GPU, semiconductor, AI infrastructure, India, investment, NVIDIA, edge computing">
+    <title>GPU PITCH MEETING | The Complete Knowledge System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">GPU PITCH MEETING</a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#fundamentals" class="nav-link">Fundamentals</a></li>
+                <li><a href="#value-chain" class="nav-link">Value Chain</a></li>
+                <li><a href="#gpu-types" class="nav-link">GPU Types</a></li>
+                <li><a href="#verticals" class="nav-link">Verticals</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#applications" class="nav-link">60 Applications</a></li>
+                <li><a href="#market-analysis" class="nav-link">Market</a></li>
+                <li><a href="#india" class="nav-link">India Edge</a></li>
+                <li><a href="#rules" class="nav-link">Rules</a></li>
+            </ul>
+        </div>
+        <div id="scroll-progress" class="scroll-progress"></div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">GPU PITCH MEETING</h1>
+            <p class="hero-subtitle">The Complete Knowledge System</p>
+            <p class="hero-description">
+                A foundational, execution-ready, and investor-grade reference manual on GPUs, semiconductors, and AI
+                infrastructure economics—specifically engineered for the Indian market.
+            </p>
+            <div class="hero-cta">
+                <a href="#fundamentals" class="btn btn-primary">Explore the System</a>
+                <a href="#projects" class="btn btn-secondary">View Real Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="fundamentals" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What a GPU Really Is</h2>
+                <p class="section-subtitle">Beyond definitions—understanding GPUs as parallel math engines and economic
+                    assets</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card animate-on-scroll">
+                    <div class="card-icon primary">⚡</div>
+                    <h3 class="card-title">Parallel Math Engine</h3>
+                    <p>At silicon level, a GPU is optimized for matrix multiplication, vector operations, and tensor
+                        math.</p>
+                </div>
+                <div class="card animate-on-scroll">
+                    <div class="card-icon accent">💰</div>
+                    <h3 class="card-title">Economic Asset</h3>
+                    <p>A GPU is not hardware. A GPU is a <strong>cash-generating unit</strong> if utilized correctly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="value-chain" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Semiconductor Value Chain</h2>
+                <p class="section-subtitle">Understanding where the real money is made</p>
+            </div>
+            <div class="grid grid-4">
+                <div class="card animate-on-scroll">
+                    <span class="badge">Layer 1</span>
+                    <h3>Fabrication</h3>
+                    <p>TSMC, Intel. High Capex.</p>
+                </div>
+                <div class="card animate-on-scroll">
+                    <span class="badge">Layer 2</span>
+                    <h3>Design</h3>
+                    <p>NVIDIA, AMD. IP Heavy.</p>
+                </div>
+                <div class="card animate-on-scroll">
+                    <span class="badge">Layer 3</span>
+                    <h3>Enablement</h3>
+                    <p>CUDA, TensorRT. Lock-in.</p>
+                </div>
+                <div class="card animate-on-scroll highlight">
+                    <span class="badge badge-success">Layer 4</span>
+                    <h3>Application</h3>
+                    <p>India's Domain. ROI Driven.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gpu-types" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">GPU Types & Economics</h2>
+                <p class="section-subtitle">Edge vs Consumer vs Datacenter</p>
+            </div>
+            <div id="gpu-economics-container" class="grid grid-3">
+                <!-- Content here -->
+            </div>
+            <div class="chart-container mt-xl">
+                <canvas id="gpuCostChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <section id="verticals" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Vertical Analysis</h2>
+                <p class="section-subtitle">Healthcare, Smart Cities, Industry, Personal AI</p>
+            </div>
+            <div id="verticals-container" class="grid grid-2">
+                <!-- Content here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Real-World Projects</h2>
+                <p class="section-subtitle">Actual deployments and budgets in INR</p>
+            </div>
+            <div id="projects-container" class="grid grid-2">
+                <!-- Dynamically populated -->
+            </div>
+            <div class="chart-container mt-xl animate-on-scroll">
+                <h3 class="mb-md text-center">Project Investment Landscape (INR Cr)</h3>
+                <canvas id="projectPortfolioChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <section id="applications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">60 Advanced Applications</h2>
+                <p class="section-subtitle">The full catalog of GPU-powered opportunities</p>
+            </div>
+            <div id="applications-container" class="grid grid-3">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </section>
+
+    <section id="market-analysis" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Market & Revenue</h2>
+                <p class="section-subtitle">The economics of GPU services</p>
+            </div>
+            <div id="market-container" class="grid grid-2">
+                <!-- Content here -->
+            </div>
+            <div class="chart-container mt-xl animate-on-scroll">
+                <h3 class="mb-md text-center">Global GPU Market Growth (₹ Lakh Cr)</h3>
+                <canvas id="marketGrowthChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <section id="india" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">India's Edge</h2>
+                <p class="section-subtitle">Why Layer 4 belongs to India</p>
+            </div>
+            <div id="india-container" class="grid grid-3">
+                <!-- Content here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="rules" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Eternal Ruleset</h2>
+                <p class="section-subtitle">10-year truths of GPU economics</p>
+            </div>
+            <div id="rules-container" class="grid grid-3">
+                <!-- Content here -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 GPU PITCH MEETING | The Complete Knowledge System</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
